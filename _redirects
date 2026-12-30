@@ -1,0 +1,2 @@
+# Serve the analyzer at the site root
+/  /big-o-analyzer.html  200
